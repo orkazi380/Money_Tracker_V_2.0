@@ -1,0 +1,53 @@
+{
+  "expo": {
+    "name": "Money Tracker",
+    "slug": "Expo",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/A high-resolution icr1.png",
+    "scheme": "expo",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#121212",
+        "foregroundImage": "./assets/A high-resolution icr1.png"
+      },
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false,
+      "package": "com.qwerty_expo_joe.Expo"
+    },
+    "web": {
+      "output": "static",
+      "favicon": "./assets/A high-resolution icr1.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/A high-resolution icr1.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#121212",
+          "dark": {
+            "backgroundColor": "#121212"
+          }
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "212da118-29a8-4b79-ac4c-fe7b8c696925"
+      }
+    }
+  }
+}
